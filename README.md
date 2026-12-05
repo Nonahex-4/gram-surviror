@@ -6,6 +6,10 @@ strefy antybiotyków, bakteriofagi, makrofagi i barwienie metodą Grama.
 
 > Jeden plik `index.html`, czysty HTML5 Canvas, bez zależności. Działa offline, także na telefonie.
 
+https://nonahex-4.github.io/gram-surviror/
+
+<img width="1464" height="880" alt="image" src="https://github.com/user-attachments/assets/6a7d28f8-c3cf-47bc-8923-891e373bf217" />
+
 ## ▶️ Uruchomienie
 
 1. Pobierz `index.html`.
